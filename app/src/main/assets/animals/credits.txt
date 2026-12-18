@@ -1,0 +1,34 @@
+Cartoon PNGs for the animals below: Microsoft Fluent Emoji
+https://github.com/microsoft/fluentui-emoji (see Fluent-Emoji-LICENSE.txt)
+
+Photos from Wikimedia Commons (scaled for display). Each photo retains its listed license.
+
+parrot.jpg | Charles J. Sharp | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg
+
+duck.jpg | Richard Bartz | CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/
+https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg
+
+swan.jpg | Sanchezn | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:CygneVaires.jpg
+
+camel.jpg | Florian Prischl | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg
+
+rhinoceros.jpg | Giles Laurent | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg
+
+hippopotamus.jpg | Muhammad Mahdi Karim | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg
+
+octopus.jpg | Albert Kok | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Octopus2.jpg
+
+seal.jpg | Charles J. Sharp | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Common_seal_%28Phoca_vitulina%29_2.jpg
+
+crab.jpg | Rushenb | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Ocypode-ceratophthalma-horned-ghost-crab-krabi-thailand.jpg
+
+donkey.jpg | Adrian Pingstone | Public domain
+https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly%2C_North_Devon%2C_England.jpg
